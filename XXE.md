@@ -1,6 +1,5 @@
-# 4. XXE
 
-### 4.1 有回显
+## 4.1 有回显
 
 
 正常解析XML：
@@ -115,7 +114,7 @@ cdata.dtd:
 -------------------------------------------------------------
 ```
 
-### 4.2 Blind（无回显）
+## 4.2 Blind（无回显）
 
 在这份[XXE漏洞代码](https://github.com/JoyChou93/java-sec-code/blob/master/src/main/java/org/joychou/controller/XXE.java)中，需要设置Content-Type为`application/xml`，服务端才能获取到body内容。
 
@@ -210,7 +209,7 @@ end
 
 可能还有其他的字符和其他的Java版本没有测试。不过我猜测，自从Java 1.8的某个版本起，就不能读取换行。至于是那个版本开始，就不具体测试了，大家知道这个特性就好 -)
 
-### 4.3 支持Xinclude的XXE
+## 4.3 支持Xinclude的XXE
 
 2018年08月22日更新支持XInclude的XXE漏洞代码，详情见代码。
 
