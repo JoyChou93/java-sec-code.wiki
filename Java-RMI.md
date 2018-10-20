@@ -2,7 +2,8 @@
 ### 说明
 
 
-用Idea启动该应用默认会在1099开RMI服务，所以可以直接测试。如果没有开RMI，可以在`org.joychou.RMI.Server`类运行main函数开启。
+用Idea启动该应用默认会在127.0.0.1本地的1099端口开启RMI服务，所以可以直接测试。
+如果没有开RMI，可以在`org.joychou.RMI.Server`类运行main函数开启。
 
 ### 利用
 
