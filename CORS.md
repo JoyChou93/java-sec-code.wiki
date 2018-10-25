@@ -1,0 +1,37 @@
+
+前端发起AJAX请求都会受到同源策略（CORS）的限制。发起AJAX请求的方法：
+
+- XMLHttpRequest
+- JQuery的`$.ajax`
+- Fetch
+
+前端在发起AJAX请求时，同域或者直接访问的情况下，Request的Header中的Origin为空。此时，如果后端或者Nginx设置了`Access-Control-Allow-Origin`，那么Response的header中不会出现`Access-Control-Allow-Origin`。
+
+
+### POC
+
+```
+<html>
+  <script src="https://cdn.bootcss.com/jquery/3.3.1/jquery.min.js">
+  </script>
+  <body>
+    <script>
+      $.ajax({
+        type: "GET",
+        url: "http://localhost:8080/cors/vuls2",
+        success: function(data) {
+          alert(data);
+        },
+        error: function(msg) {
+          alert(msg)
+        }
+      });
+    </script>
+  </body>
+
+</html>
+```
+
+### 参考
+
+https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS
