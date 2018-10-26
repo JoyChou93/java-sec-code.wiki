@@ -1,4 +1,3 @@
-
 前端发起AJAX请求都会受到同源策略（CORS）的限制。发起AJAX请求的方法：
 
 - XMLHttpRequest
