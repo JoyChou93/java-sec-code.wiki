@@ -5,7 +5,7 @@
 - JQuery的`$.ajax`
 - Fetch
 
-前端在发起AJAX请求时，同域或者直接访问的情况下，Request的Header中的Origin为空。此时，如果后端或者Nginx设置了`Access-Control-Allow-Origin`，那么Response的header中不会出现`Access-Control-Allow-Origin`。
+前端在发起AJAX请求时，同域或者直接访问的情况下，因为没有跨域的需求，所以Request的Header中的Origin为空。此时，如果后端代码是`response.setHeader("Access-Control-Allow-Origin", origin)`，那么Response的header中不会出现`Access-Control-Allow-Origin`，因为Origin为空。
 
 
 ### POC
