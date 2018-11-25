@@ -49,7 +49,7 @@
 3. test.joychou.org后端设置`Access-Control-Allow-Credentials`为true
 4. test.joychou.org后端设置`Access-Control-Allow-Origin`为Origin里的值
 
-http://xxx.joychou.org/test.html代码：
+http://xxx.joychou.org/test.html 代码：
 
 ```html
 <html>
