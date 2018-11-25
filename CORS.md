@@ -32,7 +32,14 @@
 ```
 ### 说明
 
-- Origin为空，为安全的情况。做安全限制需要注意空Origin，不要一起限制了。
+- 同域的请求会自动带上Cookie。
+- Origin为空，表示是同域或直接访问，视为安全情况。做安全限制需要注意空Origin，不要一起限制了。
+- 后端设置`Access-Control-Allow-Origin`为*的情况下，跨域的时候前端如果设置`withCredentials`为true会异常。`The value of the 'Access-Control-Allow-Origin' header in the response must not be the wildcard '*' when the request's credentials mode is 'include'.`
+- 后端设置`Access-Control-Allow-Credentials`为true，表示跨域请求后端接口时，允许带上Cookie。此时，前端必须设置`withCredentials`为true。同时，由于Cookie本身也受同源策略限制，所以Cookie要实现跨域跨域还需要满足
+    - 相同的一级域名下（比如joychou.org）
+    - Cookie的domain设置为`.joychou.org`
+    - 不能实现a.com带上`aaa=bbb`的Cookie，跨域请求b.com，b.com的请求中头的Cookie不可能存在`aaa=bbb`
+
 
 ### 参考
 
