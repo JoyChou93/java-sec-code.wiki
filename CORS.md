@@ -77,4 +77,5 @@ http://xxx.joychou.org/test.html 代码：
 ```
 ### 参考
 
-https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS
+- [CORS跨域原理浅析](https://zhuanlan.zhihu.com/p/29980092)
+- https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS
