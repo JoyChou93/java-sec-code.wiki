@@ -1,6 +1,4 @@
-有时候开发同学为了测试方便，JSONP接口限制了Referer，但是直接访问也就是空Referer没有限制。
-
-正常来讲，前端发起的请求默认都会带着Referer，所以简单说下如何绕过空Referer。
+有时候开发同学为了测试方便，JSONP接口能直接访问，不直接访问做了Referer限制。正常来讲，前端发起的请求默认都会带着Referer，所以简单说下如何绕过空Referer。
 
 ### Poc 1
 
@@ -28,3 +26,4 @@
 ### Reference
 
 - https://stackoverflow.com/questions/6817595/remove-http-referer
+- https://drops.org.cn/PENETRATION/Json-with-Padding.html
