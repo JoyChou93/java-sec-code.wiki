@@ -8,5 +8,6 @@
 - [CORS](https://github.com/JoyChou93/java-sec-code/wiki/CORS)
 - [CSRF](https://github.com/JoyChou93/java-sec-code/wiki/CSRF)
 - [JSONP](https://github.com/JoyChou93/java-sec-code/wiki/JSONP)
+- [Actuators-to-RCE](https://github.com/JoyChou93/java-sec-code/wiki/Actuators-to-RCE)
 - [Others](https://github.com/JoyChou93/java-sec-code/wiki/others)
 
