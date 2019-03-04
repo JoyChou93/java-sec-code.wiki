@@ -41,7 +41,7 @@ xxx.xml内容：
 </configuration>
 ```
 
-针对Java版本的JNDI注入，可执行Google，都有姿势可以绕过。
+针对Java版本的JNDI注入，可自行Google，都有姿势可以绕过。
 
 RMIServer.java
 ```java
