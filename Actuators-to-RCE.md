@@ -7,7 +7,7 @@
 
 必须如下配置logback才能造成XXE和RCE：
 
-1. 文件名必须是`logback.xml`
+1. 文件名必须是`logback.xml`或`logback-spring.xml`
 2. 配置了`jmxConfigurator`
 
 比如下面的`logback.xml`配置：
