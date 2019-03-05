@@ -8,7 +8,7 @@
 必须如下配置logback才能造成XXE和RCE：
 
 1. SpringBoot配置logback默认的文件名是`logback.xml`或`logback-spring.xml`，但是也可以在`application.properties`里配置`logging.config=classpath:logback-aaa.xml`，这样logback的文件名就是`logback-aaa.xml`
-2. 配置了`jmxConfigurator`
+2. logback内容配置了`jmxConfigurator`
 
 比如下面的`logback.xml`配置：
 
