@@ -1,2 +1,38 @@
 
-传送门：[How to Fix CSRF](https://joychou.org/web/how-to-prevent-csrf.html)
+### 相关代码
+
+https://github.com/JoyChou93/java-sec-code/commit/590891b895f256732de2b5fedbee91ad3164fd56
+
+### 描述
+
+使用spring-security自带的csrf模块 + thymeleaf模板进行csrf校验。
+
+### 测试
+
+访问 http://localhost:8080/csrf/ ，点击submit，提示`CSRF passed.`，标识csrf校验通过。此时可以看到源代码的`CsrfToken`和cookie里的`CsrfToken`。
+
+
+### 说明
+
+1、spring-security默认token存在session里，但存在后端多台服务器情况，session不能同步的问题，所以一般使用cookie模式。
+
+2、spring-security的5.x版本不适配springboot 1.5，因为1.5的springboot的spring-core版本是4.x，所以spring-security改为4.x即可适配。
+
+3、如果使用spring mvc的form表单，或者Thymeleaf 2.1+以上并且使用`@EnableWebSecurity`，`CsrfToken`会自动引进来。可参考：https://docs.spring.io/spring-security/site/docs/5.0.x/reference/html/taglibs.html#the-csrfinput-tag
+
+
+```
+    <form name="f" th:action="@{/csrf/post}" method="post">
+        <input type="text" name="input" />
+        <input type="submit" value="Submit" />
+    </form>
+```
+
+比如，上面的代码渲染出来的结果是：
+
+```
+    <form name="f" method="post" action="/csrf/post">
+        <input type="text" name="input" />
+        <input type="submit" value="Submit" />
+    <input type="hidden" name="_csrf" value="8581b0e1-f1b9-4226-8abb-51c9daac8470" /></form>
+```
