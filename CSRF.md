@@ -36,3 +36,5 @@ https://github.com/JoyChou93/java-sec-code/commit/590891b895f256732de2b5fedbee91
         <input type="submit" value="Submit" />
     <input type="hidden" name="_csrf" value="8581b0e1-f1b9-4226-8abb-51c9daac8470" /></form>
 ```
+
+4、默认情况POST请求会进行拦截，GET/HEAD/OPTION请求不会拦截，但是都是可以定制。
