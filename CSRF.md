@@ -1,7 +1,11 @@
 
 ### 相关代码
 
+csrf基本配置：
 https://github.com/JoyChou93/java-sec-code/commit/590891b895f256732de2b5fedbee91ad3164fd56
+
+配置uri白名单和请求头的白名单：
+https://github.com/JoyChou93/java-sec-code/commit/72a54fa5dfe5d91a13090d18b9c25114ea0e4f9a
 
 ### 描述
 
