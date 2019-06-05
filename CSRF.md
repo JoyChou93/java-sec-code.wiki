@@ -22,7 +22,7 @@ https://github.com/JoyChou93/java-sec-code/commit/72a54fa5dfe5d91a13090d18b9c251
 
 2、spring-security的5.x版本不适配springboot 1.5，因为1.5的springboot的spring-core版本是4.x，所以spring-security改为4.x即可适配。
 
-3、如果使用spring mvc的form表单，或者Thymeleaf 2.1+以上并且使用`@EnableWebSecurity`，`CsrfToken`会自动引进来。可参考：https://docs.spring.io/spring-security/site/docs/5.0.x/reference/html/taglibs.html#the-csrfinput-tag
+3、测试发现，thymeleaf使用`th:action`的form表单，会自动添加token。
 
 
 ```
