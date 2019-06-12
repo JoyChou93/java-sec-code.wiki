@@ -1,6 +1,6 @@
 ## 描述
 
-用java.net.URL类的getHost被绕过情况：
+用java.net.URL类的getHost被绕过情况
 
 ## 测试环境
 
@@ -33,7 +33,7 @@ public String url_bypass(HttpServletRequest request) throws Exception{
 
 ## 原理
 
-http://localhost:8080/url/url_bypass?url=http://www.baidu.com%23@www.joychou.org/a.html, URL类getHost为www.joychou.org，在白名单中，但是通过浏览器直接访问http://www.baidu.com#@www.joychou.org/a.html， 浏览器请求的是www.baidu.com，导致绕过。
+http://localhost:8080/url/url_bypass?url=http://www.baidu.com%23@www.joychou.org/a.html, URL类getHost为www.joychou.org，在白名单中。但是通过浏览器直接访问http://www.baidu.com#@www.joychou.org/a.html， 浏览器请求的是www.baidu.com，导致绕过。
 
 当getHost的域名在白名单内，并且getHost的域名和浏览器实际请求域名不一致，就会产生安全问题。
 
