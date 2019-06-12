@@ -45,3 +45,17 @@ http://localhost:8080/url/url_bypass?url=http://www.baidu.com%23@www.joychou.org
 |http://test.joychou.org%5c@www.joychou.org/a.html|http://test.joychou.org\@www.joychou.org/a.html|www.joychou.org|http://test.joychou.org/@www.joychou.org/a.html|是|能|
 |http://test.joychou.org%5cwww.joychou.org/a.html|http://test.joychou.org\www.joychou.org/a.html|test.joychou.org\www.joychou.org|http://test.joychou.org/www.joychou.org/a.html|是|能|
 
+
+## 其他
+
+url白名单绕过的各种payload：
+
+- http://www.joychou.org.evil.com
+- http://www.eviljoychou.org
+- http://www.evil.com/www.joychou.org/
+- http://www.evil.com\www.joychou.org/
+- http://www.joychou.org#@evil.com
+- http://evil.com\www.joychou.org/a.html
+- http://evil.com\@www.joychou.org/a.html
+- http://evil.com#@www.joychou.org
+- http://evil.com?%0a@www.joychou.org/
