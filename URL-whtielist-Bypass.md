@@ -42,6 +42,6 @@ http://localhost:8080/url/url_bypass?url=http://www.baidu.com%23@www.joychou.org
 |POC | url | getHost |Chrome| 是否绕过 | 是否能跟path|
 |:-: | :-: | :-: | :-: | :-:| :-:|
 |http://test.joychou.org%23@www.joychou.org/a.html| http://test.joychou.org#@www.joychou.org/a.html| www.joychou.org|http://test.joychou.org/ | 是| 不能| 
-|http://localhost:8080/url/url_bypass?url=http://test.joychou.org%5c@www.joychou.org/a.html|http://test.joychou.org\@www.joychou.org/a.html|www.joychou.org|http://test.joychou.org/@www.joychou.org/a.html|是|能|
-|http://localhost:8080/url/url_bypass?url=http://test.joychou.org%5cwww.joychou.org/a.html|http://test.joychou.org\www.joychou.org/a.html|test.joychou.org\www.joychou.org|http://test.joychou.org/www.joychou.org/a.html|是|能|
+|http://test.joychou.org%5c@www.joychou.org/a.html|http://test.joychou.org\@www.joychou.org/a.html|www.joychou.org|http://test.joychou.org/@www.joychou.org/a.html|是|能|
+|http://test.joychou.org%5cwww.joychou.org/a.html|http://test.joychou.org\www.joychou.org/a.html|test.joychou.org\www.joychou.org|http://test.joychou.org/www.joychou.org/a.html|是|能|
 
