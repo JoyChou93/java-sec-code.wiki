@@ -37,7 +37,7 @@ http://localhost:8080/url/url_bypass?url=http://www.baidu.com%23@www.joychou.org
 
 当getHost的域名在白名单内，并且getHost的域名和浏览器实际请求域名不一致，就会产生安全问题。
 
-相关表格：
+相关表格如下，实际利用过程中把test.joychou.org替换成evil.com。
 
 |POC | url | getHost |Chrome| 是否绕过 | 是否能跟path|
 |:-: | :-: | :-: | :-: | :-:| :-:|
