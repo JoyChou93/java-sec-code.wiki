@@ -35,8 +35,13 @@ public String url_bypass(HttpServletRequest request) throws Exception{
 
 http://localhost:8080/url/url_bypass?url=http://www.baidu.com%23@www.joychou.org/a.html, URL类getHost为www.joychou.org，在白名单中，但是通过浏览器直接访问http://www.baidu.com#@www.joychou.org/a.html， 浏览器请求的是www.baidu.com，导致绕过。
 
+当getHost的域名在白名单内，并且getHost的域名和浏览器实际请求域名不一致，就会产生安全问题。
+
 相关表格：
 
 |POC | url | getHost |Chrome| 是否绕过 | 是否能跟path|
 |:-: | :-: | :-: | :-: | :-:| :-:|
 |http://test.joychou.org%23@www.joychou.org/a.html| http://test.joychou.org#@www.joychou.org/a.html| www.joychou.org|http://test.joychou.org/ | 是| 不能| 
+|http://localhost:8080/url/url_bypass?url=http://test.joychou.org%5c@www.joychou.org/a.html|http://test.joychou.org\@www.joychou.org/a.html|www.joychou.org|http://test.joychou.org/@www.joychou.org/a.html|是|能|
+|http://localhost:8080/url/url_bypass?url=http://test.joychou.org%5cwww.joychou.org/a.html|http://test.joychou.org\www.joychou.org/a.html|test.joychou.org\www.joychou.org|http://test.joychou.org/www.joychou.org/a.html|是|是|
+
