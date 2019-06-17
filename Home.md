@@ -9,5 +9,6 @@
 - [CSRF](https://github.com/JoyChou93/java-sec-code/wiki/CSRF)
 - [JSONP](https://github.com/JoyChou93/java-sec-code/wiki/JSONP)
 - [Actuators-to-RCE](https://github.com/JoyChou93/java-sec-code/wiki/Actuators-to-RCE)
+- [URL whtielist Bypass](https://github.com/JoyChou93/java-sec-code/wiki/URL-whtielist-Bypass)
 - [Others](https://github.com/JoyChou93/java-sec-code/wiki/others)
 
