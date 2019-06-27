@@ -6,18 +6,15 @@
 
 ## 2. 支持协议
 
-由于Java没有php的cURL，所以Java SSRF支持的协议，不能像php使用`curl -V`查看，不过可通过`sun.net.www.protocol`查看。
-
 ```
 file ftp mailto http https jar netdoc
 ```
 
+如果发起网络请求的类是带HTTP开头，那只支持HTTP、HTTPS协议。
+
 ## 3. 重定向
 
-先说结论：Java默认会跟随重定向。
-
-先在一台vps上写一个302.php，代码如下：
-
+Java默认会跟随重定向。先在一台vps上写一个302.php，代码如下：
 
 ```
 <?php
@@ -29,7 +26,7 @@ header("location: $url");
 访问payload
 
 ```
-http://localhost:8080/download?url=http://joychou.me/302.php
+http://localhost:8080/urlConnection?url=http://joychou.me/302.php
 ```
 
 收到异常：
@@ -83,6 +80,7 @@ java.net.MalformedURLException: unknown protocol: gopher
 Java TTL的值可以通过下面三种方式进行修改：
 
 1. JVM添加启动参数`-Dsun.net.inetaddr.ttl=0`
+
 2. 通过代码进行修改
    ```
    java.security.Security.setProperty("networkaddress.cache.negative.ttl" , "0");
@@ -95,8 +93,11 @@ Java TTL的值可以通过下面三种方式进行修改：
 - Java默认跟随重定向；
 - Java默认TTL为10；
 - 是否受DNS Rebinding影响取决于缓存；
-- 如果发起网络请求的类是带HTTP开头，那只支持HTTP、HTTPS协议。
 - 传入的URL协议必须和重定向后的URL协议一致。如果不一致，相当于没有进行重定向，返回空页面。
 
+## 6. Preference
+
+- [SSRF in Java](https://joychou.org/java/javassrf.html)
+- [Use DNS Rebinding to Bypass SSRF in JAVA](https://joychou.org/java/use-dnsrebinding-to-bypass-ssrf-in-java.html)
 
 
