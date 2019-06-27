@@ -93,6 +93,7 @@ Java TTL的值可以通过下面三种方式进行修改：
 - Java默认跟随重定向；
 - Java默认TTL为10；
 - 是否受DNS Rebinding影响取决于缓存；
+- 如果发起网络请求的类是带HTTP开头，那只支持HTTP、HTTPS协议。
 - 传入的URL协议必须和重定向后的URL协议一致。如果不一致，相当于没有进行重定向，返回空页面。
 
 ## 6. Preference
