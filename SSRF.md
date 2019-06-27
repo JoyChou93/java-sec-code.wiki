@@ -74,7 +74,7 @@ java.net.MalformedURLException: unknown protocol: gopher
 所以，Java的SSRF利用方式比较局限：
 
 - 利用file协议任意文件读取
-- 利用http协议探测端口或者调用内部接口
+- 利用http协议探测端口或攻击内网服务
 
 ## 4. DNS Rebinding
 
