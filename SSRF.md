@@ -83,8 +83,11 @@ java.net.MalformedURLException: unknown protocol: gopher
 Java TTL的值可以通过下面三种方式进行修改：
 
 1. JVM添加启动参数`-Dsun.net.inetaddr.ttl=0`
-2. 通过代码进行修改`java.security.Security.setProperty("networkaddress.cache.negative.ttl" , "0");`
-3. 修改`/Library/Java/JavaVirtualMachines/jdk1.8.0_121.jdk/Contents/Home/jre/lib/security/java.security(我MAC下的路径)`里的`networkaddress.cache.negative.ttl=0`
+2. 通过代码进行修改
+   ```
+   java.security.Security.setProperty("networkaddress.cache.negative.ttl" , "0");
+   ```
+3. 修改`java.security`里的`networkaddress.cache.negative.ttl`变量为0
 
 
 ## 5. 总结
