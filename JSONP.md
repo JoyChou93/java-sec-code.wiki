@@ -42,7 +42,15 @@ protected boolean isValidJsonpQueryParam(String value) {
 
 ```
 
+返回：
+
+```
+/**/test({"phone":"18200001111","name":"JoyChou"});
+```
+
 ## 前端调用代码
+
+使用jax的jsonp调用方式，运行后会弹框`JoyChou`。
 
 ```html
 <html>
@@ -66,7 +74,6 @@ $(document).ready(function() {
 </html>
 ```
 
-弹框`JoyChou`。
 
 ## 空Referer绕过
 
