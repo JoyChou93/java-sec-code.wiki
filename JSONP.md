@@ -1,5 +1,7 @@
 ## 自动添加为JSONP
 
+### 代码
+
 代码很简单：
 
 ```
@@ -47,6 +49,10 @@ protected boolean isValidJsonpQueryParam(String value) {
 ```
 /**/test({"phone":"18200001111","name":"JoyChou"});
 ```
+
+## 安全风险
+
+使用`AbstractJsonpResponseBodyAdvice`能避免callback导致的XSS问题，但是会带来一个新的风险：可能有的JSON接口强行被设置为了JSONP，导致JSON劫持。所以使用`AbstractJsonpResponseBodyAdvice`，需要默认校验所有jsonp接口的referer是否合法。
 
 ## 前端调用代码
 
