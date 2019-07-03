@@ -50,7 +50,10 @@ protected boolean isValidJsonpQueryParam(String value) {
 
 ## 前端调用代码
 
-使用jax的jsonp调用方式，运行后会弹框`JoyChou`。
+- 使用ajax的jsonp调用方式，运行后会弹框`JoyChou`。
+- 使用script src方式，运行后会弹框`JoyChou`。
+
+使用ajax的jsonp调用方式代码：
 
 ```html
 <html>
@@ -74,6 +77,19 @@ $(document).ready(function() {
 </html>
 ```
 
+script src方式代码：
+
+```
+<html>
+
+<script>
+	function test(data){
+		alert(data.name);
+	}
+</script>
+<script src=http://localhost:8080/jsonp/referer?callback=test></script>
+</html>
+```
 
 ## 空Referer绕过
 
