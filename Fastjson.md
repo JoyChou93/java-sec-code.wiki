@@ -2,7 +2,7 @@
 
 前几天护网杯比赛中，有一题关于Fastjson反序列化。有人在问为什么没有利用成功，而且比赛结束后的writeup也是用的`JdbcRowSetImpl`EXP，所以简单看看原因。
 
-![easy_web.png](https://joychou-blog.oss-cn-hangzhou.aliyuncs.com/usr/uploads/2018/10/4088994821.png)
+<img src="https://joychou-blog.oss-cn-hangzhou.aliyuncs.com/usr/uploads/2018/10/4088994821.png">
 
 # 利用
 
@@ -76,7 +76,6 @@ public class Exploit {
 2. 编译要执行的命令，并且提供一个Web接口
     ```
     javac Exploit.java
-    java Exploit
     python -m SimpleHTTPServer 8888
     ```
 3. 提交POST的EXP，Content-Type设置为`Content-Type: application/json`
@@ -200,5 +199,4 @@ org.springframework
 https://blog.csdn.net/liupeifeng3514/article/details/78998127
 
 
-  [1]: 
   [2]: https://joychou-blog.oss-cn-hangzhou.aliyuncs.com/usr/uploads/2018/10/3759753488.png
