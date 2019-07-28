@@ -22,7 +22,10 @@ https://github.com/JoyChou93/java-sec-code/commit/72a54fa5dfe5d91a13090d18b9c251
 
 2、spring-security的5.x版本不适配springboot 1.5，因为1.5的springboot的spring-core版本是4.x，所以spring-security改为4.x即可适配。
 
-3、测试发现，thymeleaf使用`th:action`的form表单，会自动添加token。
+3、thymeleaf使用`th:action`的form表单，spring版本3.2+并且Thymeleaf版本2.1+ ，会自动添加token。
+
+>Using @EnableWebMvcSecurity instead of @EnableWebSecurity to enable automatic injection of CSRF token with Thymeleaf tags. Also use <form th:action> instead of <form action> with Spring 3.2+ and Thymeleaf 2.1+ to force Thymeleaf to include the CSRF token as a hidden field automatically (source Spring JIRA).
+
 
 
 ```
