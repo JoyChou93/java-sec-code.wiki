@@ -8,6 +8,7 @@
 - [Java RMI](https://github.com/JoyChou93/java-sec-code/wiki/Java-RMI)
 - [JSONP](https://github.com/JoyChou93/java-sec-code/wiki/JSONP)
 - [Others](https://github.com/JoyChou93/java-sec-code/wiki/others)
+- [POI-OOXML XXE](https://github.com/JoyChou93/java-sec-code/wiki/POI-OOXML-XXE)
 - [SQLI](https://github.com/JoyChou93/java-sec-code/wiki/SQL-Inject)
 - [SSRF](https://github.com/JoyChou93/java-sec-code/wiki/SSRF)
 - [SSTI](https://github.com/JoyChou93/java-sec-code/wiki/SSTI)
