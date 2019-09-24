@@ -54,6 +54,14 @@ protected boolean isValidJsonpQueryParam(String value) {
 
 使用`AbstractJsonpResponseBodyAdvice`能避免callback导致的XSS问题，但是会带来一个新的风险：可能有的JSON接口强行被设置为了JSONP，导致JSON劫持。所以使用`AbstractJsonpResponseBodyAdvice`，需要默认校验所有jsonp接口的referer是否合法。
 
+## 注意
+
+在Spring Framework 5.1，移除了`AbstractJsonpResponseBodyAdvice`类。Springboot `2.1.0 RELEASE`默认使用spring framework版本5.1.2版本。也就是在SpringBoot `2.1.0 RELEASE`及以后版本都不能使用该功能，用CORS替代。
+
+https://docs.spring.io/spring/docs/5.0.x/javadoc-api/org/springframework/web/servlet/mvc/method/annotation/AbstractJsonpResponseBodyAdvice.html
+
+>Will be removed as of Spring Framework 5.1, use CORS instead.
+
 ## 前端调用代码
 
 - 使用ajax的jsonp调用方式，运行后会弹框`JoyChou`。
