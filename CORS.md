@@ -7,7 +7,7 @@
 前端在发起AJAX请求时，同域或者直接访问的情况下，因为没有跨域的需求，所以Request的Header中的Origin为空。此时，如果后端代码是`response.setHeader("Access-Control-Allow-Origin", origin)`，那么Response的header中不会出现`Access-Control-Allow-Origin`，因为Origin为空。
 
 
-### POC
+## POC
 
 ```
 <html>
@@ -30,7 +30,7 @@
 
 </html>
 ```
-### 说明
+## 说明
 
 - 同域的请求会自动带上Cookie。
 - Origin为空，表示是同域或直接访问，视为安全情况。做安全限制需要注意空Origin，不要一起限制了。
@@ -40,7 +40,7 @@
     - Cookie的domain设置为`.joychou.org`
 - 不能实现a.com带上Cookie跨域请求b.com，b.com的请求中头的Cookie不会存在a.com的Cookie。
 
-### 跨域带Cookie测试
+## 跨域带Cookie测试
 
 测试在xxx.joychou.org跨域请求test.joychou.org，并且成功在test.joychou.org请求头里带上xxx.joychou.org的Cookie。相关步骤：
 
@@ -75,7 +75,29 @@ http://xxx.joychou.org/test.html 代码：
 
 </html>
 ```
-### 参考
+
+## Nginx导致Cors及修复方案
+
+存在漏洞配置：
+```
+add_header  Access-Control-Allow-Origin *;
+add_header Access-Control-Allow-Methods GET,POST,PUT,DELETE,OPTIONS;
+add_header 'Access-Control-Allow-Credentials' 'true';
+```
+or
+
+```
+add_header 'Access-Control-Allow-Origin' "$http_origin";
+add_header Access-Control-Allow-Methods GET,POST,PUT,DELETE,OPTIONS;
+add_header 'Access-Control-Allow-Credentials' 'true';
+```
+
+修复方案需要限制origin：
+```
+add_header 'Access-Control-Allow-Origin' https://test.joychou.org;
+add_header 'Access-Control-Allow-Origin' http://test.joychou.org;
+```
+## 参考
 
 - [CORS跨域原理浅析](https://zhuanlan.zhihu.com/p/29980092)
 - https://developer.mozilla.org/zh-CN/docs/Web/HTTP/Access_control_CORS
