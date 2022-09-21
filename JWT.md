@@ -61,7 +61,8 @@ payload
 }
 ```
 
-构造恶意的JWT Token代码:
+构造恶意的JWT Token，将nickname的joychou改为hacker。代码:
+
 ```python
 import jwt 
 
