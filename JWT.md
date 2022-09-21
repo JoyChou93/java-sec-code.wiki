@@ -1,7 +1,8 @@
 ### 应用流程
 
-1. 访问 http://localhost:8080/jwt/createToken ，根据当前登录用户生成一个JWT的Token，并且设置到COOKIE中，键值为`USER_COOKIE`。
-2. 访问 http://localhost:8080/jwt/getName ，从COOKIE中获取`USER_COOKIE`的COOKIE值，返回获取到的nickname。
+1、访问 http://localhost:8080/jwt/createToken ，根据当前登录用户生成一个JWT的Token，并且设置到COOKIE中，键值为`USER_COOKIE`。
+
+2、访问 http://localhost:8080/jwt/getName ，从COOKIE中获取`USER_COOKIE`的COOKIE值，返回获取到的nickname。
 
 ### 攻击步骤
 
