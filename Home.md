@@ -4,6 +4,7 @@
 - [CORS](https://github.com/JoyChou93/java-sec-code/wiki/CORS)
 - [CSRF](https://github.com/JoyChou93/java-sec-code/wiki/CSRF)
 - [CVE-2022-22978](https://github.com/JoyChou93/java-sec-code/wiki/CVE-2022-22978)
+- [CVE-2022-21724](https://github.com/JoyChou93/java-sec-code/wiki/CVE-2022-21724)
 - [Deserialize](https://github.com/JoyChou93/java-sec-code/wiki/Deserialize)
 - [Fastjson](https://github.com/JoyChou93/java-sec-code/wiki/Fastjson)
 - [Java RMI](https://github.com/JoyChou93/java-sec-code/wiki/Java-RMI)
