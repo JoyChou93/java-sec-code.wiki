@@ -1,6 +1,7 @@
 ## 漏洞说明文档
 
 - [Actuators-to-RCE](https://github.com/JoyChou93/java-sec-code/wiki/Actuators-to-RCE)
+- [Actuator-Information-Leakage](https://github.com/JoyChou93/java-sec-code/wiki/Actuator-Information-Leakage)
 - [CORS](https://github.com/JoyChou93/java-sec-code/wiki/CORS)
 - [CSRF](https://github.com/JoyChou93/java-sec-code/wiki/CSRF)
 - [CVE-2022-22978](https://github.com/JoyChou93/java-sec-code/wiki/CVE-2022-22978)
