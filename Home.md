@@ -5,7 +5,7 @@
 - [CORS](https://github.com/JoyChou93/java-sec-code/wiki/CORS)
 - [CSRF](https://github.com/JoyChou93/java-sec-code/wiki/CSRF)
 - [CVE-2022-22978](https://github.com/JoyChou93/java-sec-code/wiki/CVE-2022-22978)
-- JDBC Attack
+- [JDBC Attack](https://github.com/JoyChou93/java-sec-code/blob/master/src/main/java/org/joychou/controller/Jdbc.java)
     - [Postgresql](https://github.com/JoyChou93/java-sec-code/wiki/CVE-2022-21724)
     - [DB2](https://github.com/JoyChou93/java-sec-code/wiki/JDBC-DB2-Attack)
 - [Deserialize](https://github.com/JoyChou93/java-sec-code/wiki/Deserialize)
